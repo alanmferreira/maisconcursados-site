@@ -1,10 +1,10 @@
 {
- "data": "29/11",
+ "data": "30/11",
  "titulo": "Giro dos Concursos",
  "itens": [
-  {"tag": "ABRE AMANHÃ", "tom": "warn", "titulo": "DPE-AM abre segunda", "detalhe": "Inscrições de 30/11 a 04/01/2027. Isenção até 04/12."},
-  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "BACEN: FGV é a banca", "detalhe": "170 vagas. Edital ainda não saiu; esperado até o fim do ano."},
-  {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "Nível superior e Assistente Securitário (FCC). Só pelo site da FCC."},
-  {"tag": "DICA", "tom": "good", "titulo": "Domingo de revisão", "detalhe": "Refaça 20 questões dos seus erros e planeje a semana."}
+  {"tag": "ABRE HOJE", "tom": "warn", "titulo": "DPE-AM abriu hoje", "detalhe": "Inscrições até 04/01/2027 (FCC). Isenção só até 04/12."},
+  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "BACEN: FGV é a banca", "detalhe": "170 vagas. Edital previsto até 30/12."},
+  {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "Nível superior pela FCC. Taxa de R$ 87."},
+  {"tag": "DICA", "tom": "good", "titulo": "Semana nova, plano novo", "detalhe": "Escolha 3 matérias e faça 20 questões de cada."}
  ]
 }

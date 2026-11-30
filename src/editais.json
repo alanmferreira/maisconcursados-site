@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-29",
+ "atualizadoEm": "2026-11-30",
  "aviso": "Conferido em 13/10/2026 no texto dos editais e em pelo menos duas fontes independentes. Os sites das bancas bloquearam a leitura automática, por isso confirme sempre no edital oficial antes de se inscrever.",
  "editais": [
   {
@@ -244,9 +244,13 @@
     {
      "nome": "Ceisc (contrato BC-FGV, 19/11)",
      "url": "https://ceisc.com.br/blog/post/banco-central-do-brasil-assina-contrato-com-a-fgv-e-novo-edital-e-iminente"
+    },
+    {
+     "nome": "Nova Concursos (FGV e edital até 30/12)",
+     "url": "https://www.novaconcursos.com.br/portal/?p=318602"
     }
    ],
-   "conferidoEm": "2026-11-26"
+   "conferidoEm": "2026-11-30"
   },
   {
    "id": "receita-federal",
@@ -644,7 +648,7 @@
    "salario": "R$ 4.713,02 a R$ 8.006,38",
    "inscricoesAte": "2027-01-04",
    "previsao": "",
-   "obs": "Edital publicado em 31/10/2026. Inscrições de 30/11/2026 a 04/01/2027, só pela internet. Isenção de 30/11 a 04/12/2026. Taxa R$ 100 (médio/técnico) e R$ 125 (superior); pagamento até 05/01/2027. Prova objetiva em 07/03/2027 (60 questões). Níveis médio, técnico e superior.",
+   "obs": "Edital publicado em 31/10/2026. Inscrições de 30/11/2026 a 04/01/2027, só pela internet. Isenção de 30/11 a 04/12/2026. Taxa R$ 100 (médio/técnico) e R$ 125 (superior); pagamento até 05/01/2027. Prova objetiva em 07/03/2027 (60 questões). Níveis médio, técnico e superior. Inscrições abrem hoje, 30/11, às 10h.",
    "validado": true,
    "fontes": [
     {
@@ -654,9 +658,13 @@
     {
      "nome": "Gran Cursos",
      "url": "https://blog.grancursosonline.com.br/concurso-dpe-am-edital-publicado-2026"
+    },
+    {
+     "nome": "Ache Concursos (abrem hoje, 30/11)",
+     "url": "https://www.acheconcursos.com.br/noticias/23-concursos-abrem-inscricoes-em-8-estados-nesta-segunda-30-94967"
     }
    ],
-   "conferidoEm": "2026-11-01"
+   "conferidoEm": "2026-11-30"
   },
   {
    "id": "alepa",
