@@ -1,10 +1,10 @@
 {
- "data": "30/11",
+ "data": "01/12",
  "titulo": "Giro dos Concursos",
  "itens": [
-  {"tag": "ABRE HOJE", "tom": "warn", "titulo": "DPE-AM abriu hoje", "detalhe": "Inscrições até 04/01/2027 (FCC). Isenção só até 04/12."},
-  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "BACEN: FGV é a banca", "detalhe": "170 vagas. Edital previsto até 30/12."},
-  {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "Nível superior pela FCC. Taxa de R$ 87."},
-  {"tag": "DICA", "tom": "good", "titulo": "Semana nova, plano novo", "detalhe": "Escolha 3 matérias e faça 20 questões de cada."}
+  {"tag": "ATENÇÃO", "tom": "warn", "titulo": "DPE-AM: isenção até 04/12", "detalhe": "Inscrições até 04/01/2027 (FCC)."},
+  {"tag": "ENCERRA EM 10 DIAS", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "Nível superior pela FCC. Taxa de R$ 87."},
+  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "BACEN: edital até 30/12", "detalhe": "Banca FGV. 150 vagas no contrato (100 Auditor, 50 Técnico)."},
+  {"tag": "DICA", "tom": "good", "titulo": "Dezembro é de revisão", "detalhe": "Faça 30 questões por dia e revise os erros."}
  ]
 }
