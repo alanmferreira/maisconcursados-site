@@ -1,10 +1,10 @@
 {
- "data": "02/12",
+ "data": "05/12",
  "titulo": "Giro dos Concursos",
  "itens": [
-  {"tag": "ENCERRA EM 2 DIAS", "tom": "warn", "titulo": "DPE-AM: isenção até 04/12", "detalhe": "Inscrições até 04/01/2027 (FCC)."},
-  {"tag": "ENCERRA EM 9 DIAS", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "Nível superior pela FCC. Taxa de R$ 87."},
-  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "BACEN: edital até 30/12", "detalhe": "Banca FGV. 150 vagas no contrato (100 Auditor, 50 Técnico)."},
+  {"tag": "NOVO", "tom": "info", "titulo": "BACEN: veto em 03/12", "detalhe": "Técnico segue com nível médio, salvo derrubada do veto."},
+  {"tag": "ENCERRA EM 6 DIAS", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "Nível superior pela FCC. Taxa de R$ 87."},
+  {"tag": "ENCERRA EM 9 DIAS", "tom": "warn", "titulo": "PC-AC: até 14/12", "detalhe": "Banca Idecan. Inscrições só pelo site da banca."},
   {"tag": "DICA", "tom": "good", "titulo": "Revise seus erros", "detalhe": "Refaça hoje as questões que errou ontem."}
  ]
 }

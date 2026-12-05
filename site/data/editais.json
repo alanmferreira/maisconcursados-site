@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-02",
+ "atualizadoEm": "2026-12-05",
  "aviso": "Conferido em 13/10/2026 no texto dos editais e em pelo menos duas fontes independentes. Os sites das bancas bloquearam a leitura automática, por isso confirme sempre no edital oficial antes de se inscrever.",
  "editais": [
   {
@@ -221,7 +221,7 @@
    "salario": "Estimado: Auditor R$ 18.033,52 · Técnico R$ 8.300 · Procurador R$ 27.264,30",
    "inscricoesAte": "",
    "previsao": "Autorizado em 03/07/2026. Edital previsto até 30/12/2026.",
-   "obs": "Sem edital ainda. Em 18/11/2026 o BC divulgou a FGV como banca; o contrato com a FGV foi assinado e publicado no PNCP em 19/11, segundo a imprensa (JC Concursos e Ceisc); o edital pode sair a qualquer momento. A FGV cuida de Auditor (100) e Técnico (50); as 20 vagas de Procurador são ofertadas junto com carreiras jurídicas da AGU. Um FAQ do Banco Central (10/11/2026), relatado pela imprensa, indica edital até 30/12/2026, antes do limite legal de 03/01/2027. Prova só ocorre 2 meses ou mais após o edital. O Senado aprovou em 29/10 a MP 1.375/2026, que exige nível superior para Técnico; a matéria aguarda sanção. Os salários são estimativas da imprensa. ",
+   "obs": "Sem edital ainda. Em 18/11/2026 o BC divulgou a FGV como banca; o contrato com a FGV foi assinado e publicado no PNCP em 19/11, segundo a imprensa (JC Concursos e Ceisc); o edital pode sair a qualquer momento. A FGV cuida de Auditor (100) e Técnico (50); as 20 vagas de Procurador são ofertadas junto com carreiras jurídicas da AGU. Um FAQ do Banco Central (10/11/2026), relatado pela imprensa, indica edital até 30/12/2026, antes do limite legal de 03/01/2027. Prova só ocorre 2 meses ou mais após o edital. O Senado aprovou em 29/10 a MP 1.375/2026, que exigiria nível superior para Técnico, mas o dispositivo foi vetado e o veto saiu no DOU em 03/12/2026: o Técnico segue com exigência de nível médio, salvo se o Congresso derrubar o veto em até 30 dias. Os salários são estimativas da imprensa. ",
    "destaque": true,
    "validado": true,
    "fontes": [
@@ -248,9 +248,13 @@
     {
      "nome": "Nova Concursos (FGV e edital até 30/12)",
      "url": "https://www.novaconcursos.com.br/portal/?p=318602"
+    },
+    {
+     "nome": "Nova Concursos (veto, 03/12)",
+     "url": "https://www.novaconcursos.com.br/portal/concursos/concurso-bacen"
     }
    ],
-   "conferidoEm": "2026-11-30"
+   "conferidoEm": "2026-12-05"
   },
   {
    "id": "receita-federal",
