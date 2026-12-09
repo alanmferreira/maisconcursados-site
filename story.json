@@ -1,10 +1,10 @@
 {
- "data": "08/12",
+ "data": "09/12",
  "titulo": "Giro dos Concursos",
  "itens": [
-  {"tag": "ENCERRA EM 3 DIAS", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "645 vagas, nível superior, banca FCC. Prova em 21/02/2027."},
-  {"tag": "ENCERRA EM 6 DIAS", "tom": "warn", "titulo": "PC-AC: até 14/12", "detalhe": "Banca Idecan, só pelo site da banca. Confira o edital."},
-  {"tag": "NOVO", "tom": "info", "titulo": "Receita Federal: banca FGV", "detalhe": "146 vagas. Edital esperado ainda em dezembro."},
-  {"tag": "DICA", "tom": "good", "titulo": "Revise seus erros", "detalhe": "Refaça hoje as questões que errou ontem."}
+  {"tag": "ENCERRA EM 2 DIAS", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "645 vagas, banca FCC. Inscrição só no site da banca."},
+  {"tag": "ENCERRA EM 5 DIAS", "tom": "warn", "titulo": "PC-AC: até 14/12", "detalhe": "Banca Idecan, só pelo site da banca. Confira o edital."},
+  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. Edital ainda não saiu; previsão do próprio BC."},
+  {"tag": "DICA", "tom": "good", "titulo": "Treine com cronômetro", "detalhe": "Faça 20 questões de prova em 30 minutos hoje."}
  ]
 }
