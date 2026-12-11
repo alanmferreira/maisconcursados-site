@@ -1,10 +1,10 @@
 {
- "data": "10/12",
+ "data": "11/12",
  "titulo": "Giro dos Concursos",
  "itens": [
-  {"tag": "ENCERRA AMANHÃ", "tom": "warn", "titulo": "Banestes: até 11/12", "detalhe": "645 vagas, banca FCC. Inscrição só no site da banca."},
-  {"tag": "ENCERRA EM 6 DIAS", "tom": "warn", "titulo": "PC-PE: até 16/12", "detalhe": "1.315 vagas, banca Cebraspe. Prova em 07/03/2027."},
-  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. Técnico segue com nível médio após veto."},
+  {"tag": "ENCERRA HOJE", "tom": "warn", "titulo": "Banestes: até 23h59", "detalhe": "645 vagas, banca FCC. Inscrição só no site da banca."},
+  {"tag": "ENCERRA EM 3 DIAS", "tom": "warn", "titulo": "PC-AC: até 14/12", "detalhe": "Banca Idecan. Inscrição só no site da banca."},
+  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. 150 vagas: técnico e auditor."},
   {"tag": "DICA", "tom": "good", "titulo": "Revise seus erros", "detalhe": "Refaça hoje as questões que errou na última semana."}
  ]
 }
