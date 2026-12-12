@@ -1,10 +1,10 @@
 {
- "data": "11/12",
+ "data": "12/12",
  "titulo": "Giro dos Concursos",
  "itens": [
-  {"tag": "ENCERRA HOJE", "tom": "warn", "titulo": "Banestes: até 23h59", "detalhe": "645 vagas, banca FCC. Inscrição só no site da banca."},
-  {"tag": "ENCERRA EM 3 DIAS", "tom": "warn", "titulo": "PC-AC: até 14/12", "detalhe": "Banca Idecan. Inscrição só no site da banca."},
-  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. 150 vagas: técnico e auditor."},
+  {"tag": "ENCERRADO", "tom": "info", "titulo": "Banestes: inscrições fechadas", "detalhe": "Prazo acabou em 11/12. Boleto vale até 14/12. Prova em 21/02."},
+  {"tag": "ENCERRA EM 2 DIAS", "tom": "warn", "titulo": "PC-AC: até 14/12", "detalhe": "Banca Idecan. Inscrição só no site da banca."},
+  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. 170 vagas. Técnico segue nível médio por ora."},
   {"tag": "DICA", "tom": "good", "titulo": "Revise seus erros", "detalhe": "Refaça hoje as questões que errou na última semana."}
  ]
 }

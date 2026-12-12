@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-11",
+ "atualizadoEm": "2026-12-12",
  "aviso": "Conferido em 13/10/2026 no texto dos editais e em pelo menos duas fontes independentes. Os sites das bancas bloquearam a leitura automática, por isso confirme sempre no edital oficial antes de se inscrever.",
  "editais": [
   {
@@ -442,16 +442,20 @@
    "org": "Banestes e Banescor (ES)",
    "cargo": "Analistas de nível superior (TI, econômico-financeira, Serviço Social, Comunicação) e Assistente Securitário",
    "area": "bancario",
-   "status": "aberto",
+   "status": "encerrado",
    "banca": "FCC",
    "vagas": 645,
    "vagasTexto": "645 em cadastro de reserva (625 de nível superior no Banestes, 440 delas para Analista de TI; 20 de Assistente Securitário na Banescor)",
    "salario": "R$ 4.444,43 a R$ 6.393,38, fora benefícios",
    "inscricoesAte": "2026-12-11",
    "destaque": true,
-   "obs": "Novos editais publicados em 11/11/2026. Inscrições de 12/11 (10h) a 11/12/2026 (23h59), só pelo site da FCC; boleto até 14/12. Taxa R$ 87 (nível superior) e R$ 67 (Assistente Securitário). Prova objetiva em 21/02/2027, pela manhã, em Vitória, São Mateus e Cachoeiro de Itapemirim. Isenção: confira as datas no edital (segundo o Ache Concursos, de 12 a 14/11). Os portais citam o número do edital de formas diferentes; confira no edital oficial.",
+   "obs": "Inscrições encerradas em 11/12/2026 (23h59); boleto até 14/12. Novos editais publicados em 11/11/2026. Inscrições de 12/11 (10h) a 11/12/2026 (23h59), só pelo site da FCC; boleto até 14/12. Taxa R$ 87 (nível superior) e R$ 67 (Assistente Securitário). Prova objetiva em 21/02/2027, pela manhã, em Vitória, São Mateus e Cachoeiro de Itapemirim. Isenção: confira as datas no edital (segundo o Ache Concursos, de 12 a 14/11). Os portais citam o número do edital de formas diferentes; confira no edital oficial.",
    "validado": true,
    "fontes": [
+    {
+     "nome": "Governo do ES (editais)",
+     "url": "https://www.es.gov.br/banestes-e-banescor-lancam-novos-editais-de-concurso-publico-com-645-vagas-para-cadastro-de-reserva"
+    },
     {
      "nome": "Ache Concursos",
      "url": "https://www.acheconcursos.com.br/concursos-espirito-santo/concurso-banestes-2026-saem-novos-editais-645-vagas-94579"
@@ -469,7 +473,7 @@
      "url": "https://www.concursosfcc.com.br"
     }
    ],
-   "conferidoEm": "2026-12-11"
+   "conferidoEm": "2026-12-12"
   },
   {
    "id": "sefaz-sp",
