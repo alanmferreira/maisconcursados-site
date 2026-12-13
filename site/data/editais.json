@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-12",
+ "atualizadoEm": "2026-12-13",
  "aviso": "Conferido em 13/10/2026 no texto dos editais e em pelo menos duas fontes independentes. Os sites das bancas bloquearam a leitura automática, por isso confirme sempre no edital oficial antes de se inscrever.",
  "editais": [
   {
@@ -734,24 +734,24 @@
    "vagas": 139,
    "vagasTexto": "139 + cadastro de reserva (8 Delegado, 74 Oficial Investigador, 35 Papiloscopista, 11 Perito Criminal, 4 Perito Médico-Legista, 7 Auxiliar de Necropsia)",
    "salario": "R$ 6.342,07 a R$ 19.505,66",
-   "inscricoesAte": "2026-12-14",
-   "obs": "Edital publicado em 06/11/2026. Inscrições de 11/11 a 14/12/2026, só pelo site do Idecan; taxa R$ 105 (demais cargos) e R$ 133 (Delegado), paga até 15/12. Isenção: pedidos em 11 e 12/11. Provas objetiva e discursiva em 24/01/2027, em 13 cidades do Acre. Exige nível superior.",
+   "inscricoesAte": "2027-01-14",
+   "obs": "Retificação publicada no Diário Oficial do Acre em 11/12/2026: inscrições prorrogadas até 14/01/2027 (taxa paga até 15/01/2027) e provas objetiva e discursiva adiadas para 28/02/2027 (locais divulgados em 19/02). Inscrição só pelo site do Idecan; taxa R$ 105 (demais cargos) e R$ 133 (Delegado). 13 cidades do Acre. Exige nível superior.",
    "validado": true,
    "fontes": [
     {
+     "nome": "Folha Qconcursos (prorrogação)",
+     "url": "https://folha.qconcursos.com/n/concurso-pc-ac-2026-inscricoes-prorrogadas-provas-adiadas"
+    },
+    {
+     "nome": "Ceisc (retificação no DOE-AC)",
+     "url": "https://ceisc.com.br/blog/post/governo-do-acre-prorroga-inscricoes-do-concurso-para-policia-civil-e-divulga-novo-cronograma"
+    },
+    {
      "nome": "Direção Concursos (edital publicado)",
      "url": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-pc-ac-publicado-2026"
-    },
-    {
-     "nome": "Estratégia Concursos",
-     "url": "https://concursos.estrategia.com/portal/concurso-pc-ac-2026-edital-publicado/"
-    },
-    {
-     "nome": "Gran Cursos",
-     "url": "https://blog.grancursosonline.com.br/concurso-pc-ac-edital-publicado-2026/"
     }
    ],
-   "conferidoEm": "2026-11-09"
+   "conferidoEm": "2026-12-13"
   }
  ]
 }
