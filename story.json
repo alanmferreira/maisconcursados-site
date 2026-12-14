@@ -1,30 +1,10 @@
 {
- "data": "13/12",
+ "data": "14/12",
  "titulo": "Giro dos Concursos",
  "itens": [
-  {
-   "tag": "PRORROGADO",
-   "tom": "good",
-   "titulo": "PC-AC: até 14 de janeiro",
-   "detalhe": "Inscrições prorrogadas. Prova adiada para 28/02/2027. Banca Idecan."
-  },
-  {
-   "tag": "ENCERRA EM 3 DIAS",
-   "tom": "warn",
-   "titulo": "PC-PE: até 16/12",
-   "detalhe": "Banca Cebraspe. 1.315 vagas. Inscrição pelo site da banca."
-  },
-  {
-   "tag": "EM ACOMPANHAMENTO",
-   "tom": "info",
-   "titulo": "Bacen: edital até 30/12",
-   "detalhe": "Banca FGV. 170 vagas. Edital ainda não publicado."
-  },
-  {
-   "tag": "DICA",
-   "tom": "good",
-   "titulo": "Revise seus erros",
-   "detalhe": "Refaça hoje as questões que errou na última semana."
-  }
+  {"tag": "ENCERRA HOJE", "tom": "warn", "titulo": "Banestes: último dia", "detalhe": "Nível superior, até 23h59 no site da FCC. Boleto até 15/12."},
+  {"tag": "ENCERRA EM 2 DIAS", "tom": "warn", "titulo": "PC-PE: até 16/12", "detalhe": "Banca Cebraspe. 1.315 vagas. Inscrição pelo site da banca."},
+  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. 170 vagas. Edital ainda não publicado."},
+  {"tag": "DICA", "tom": "good", "titulo": "Revise seus erros", "detalhe": "Refaça hoje as questões que errou na última semana."}
  ]
 }
