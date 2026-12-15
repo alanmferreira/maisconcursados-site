@@ -1,10 +1,10 @@
 {
- "data": "14/12",
+ "data": "15/12",
  "titulo": "Giro dos Concursos",
  "itens": [
-  {"tag": "ENCERRA HOJE", "tom": "warn", "titulo": "Banestes: último dia", "detalhe": "Nível superior, até 23h59 no site da FCC. Boleto até 15/12."},
-  {"tag": "ENCERRA EM 2 DIAS", "tom": "warn", "titulo": "PC-PE: até 16/12", "detalhe": "Banca Cebraspe. 1.315 vagas. Inscrição pelo site da banca."},
+  {"tag": "ENCERRA EM 1 DIA", "tom": "warn", "titulo": "PC-PE: até 16/12", "detalhe": "Banca Cebraspe. 1.315 vagas. Taxa paga até 18/12."},
   {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. 170 vagas. Edital ainda não publicado."},
+  {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Receita Federal: dezembro", "detalhe": "Banca FGV. 146 vagas. Prazo da portaria até 03/01."},
   {"tag": "DICA", "tom": "good", "titulo": "Revise seus erros", "detalhe": "Refaça hoje as questões que errou na última semana."}
  ]
 }
