@@ -1,10 +1,10 @@
 {
-  "data": "16/12",
+  "data": "17/12",
   "titulo": "Giro dos Concursos",
   "itens": [
-    {"tag": "ENCERRA HOJE", "tom": "warn", "titulo": "PC-PE: inscrição até hoje", "detalhe": "Banca Cebraspe. 1.315 vagas. Taxa paga até 18/12."},
-    {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. 170 vagas. Edital ainda não publicado."},
-    {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Receita Federal: dezembro", "detalhe": "Banca FGV. 146 vagas. Prazo da portaria até 03/01."},
-    {"tag": "DICA", "tom": "good", "titulo": "Simulado com cronômetro", "detalhe": "Faça hoje 30 questões com tempo cronometrado."}
+    {"tag": "ENCERROU", "tom": "info", "titulo": "PC-PE: inscrições fechadas", "detalhe": "Cebraspe. 1.315 vagas. Prazo final foi 16/12, 23h59."},
+    {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. 150 vagas. Edital ainda não publicado."},
+    {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Receita Federal: até 03/01", "detalhe": "Banca FGV. 146 vagas. Edital ainda não saiu."},
+    {"tag": "DICA", "tom": "good", "titulo": "Revise seus erros hoje", "detalhe": "Refaça as 10 questões que mais errou esta semana."}
   ]
 }
