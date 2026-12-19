@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17",
+  "atualizadoEm": "2026-12-19",
   "aviso": "Conferido em 13/10/2026 no texto dos editais e em pelo menos duas fontes independentes. Os sites das bancas bloquearam a leitura automática, por isso confirme sempre no edital oficial antes de se inscrever.",
   "editais": [
     {
@@ -261,39 +261,30 @@
       "org": "Receita Federal",
       "cargo": "Analista-Tributário e Auditor-Fiscal",
       "area": "fiscal",
-      "status": "previsto",
-      "banca": "FGV (contratação direta homologada em 23/11/2026, segundo a imprensa)",
+      "status": "aberto",
+      "banca": "FGV",
       "vagas": 146,
-      "vagasTexto": "146 (116 Analista-Tributário, 30 Auditor-Fiscal)",
-      "salario": "Estimado: Analista-Tributário ~R$ 12,7 mil · Auditor-Fiscal ~R$ 22,9 a 23,8 mil",
-      "inscricoesAte": "",
-      "previsao": "Edital previsto para dezembro de 2026; prazo da portaria até 03/01/2027.",
-      "obs": "Autorizado em 03/07/2026. A banca foi definida: a FGV, por dispensa de licitação oficializada no PNCP em 23/11/2026 (R$ 4,6 milhões, vigência de 24 meses), segundo a imprensa. Em 03/12, a coordenadora executiva da FGV disse que os editais estão \"quase finalizados\". O edital é esperado para dezembro, e o prazo da portaria vai até 03/01/2027. Inscrições e datas de prova ainda não foram definidas. Salários são estimativas e podem mudar no edital.",
+      "vagasTexto": "146 (116 Analista-Tributário, 30 Auditor-Fiscal) + cadastro de reserva",
+      "salario": "R$ 22.921,71 (Auditor-Fiscal) · R$ 12.735,99 (Analista-Tributário)",
+      "inscricoesAte": "2027-02-04",
+      "obs": "Edital nº 1/2026 publicado no DOU de 18/12/2026. Inscrições de 21/12/2026 (16h) a 04/02/2027 (16h), só pela internet, no site da FGV (conhecimento.fgv.br/concursos/rfb26). Taxa R$ 230 (Auditor-Fiscal) e R$ 130 (Analista-Tributário), paga por DARF ou Pix até 05/02/2027. Isenção: pedidos de 21/12/2026 a 05/01/2027 (CadÚnico ou doação de medula). Prova objetiva e discursiva em 21/03/2027, nas capitais e no DF. Exige graduação em qualquer área. As inscrições ainda não abriram: começam em 21/12.",
       "destaque": true,
       "validado": true,
       "fontes": [
         {
-          "nome": "Portal de Prefeitura (banca definida, 24/11)",
-          "url": "https://portaldeprefeitura.com.br/oportunidades/concurso-receita-federal-tem-banca-definida/636430/"
+          "nome": "Ache Concursos (edital publicado, 18/12)",
+          "url": "https://www.acheconcursos.com.br/concursos-brasil/concurso-receita-federal-2026-2027-edital-inscricao-95459"
         },
         {
-          "nome": "Folha Qconcursos (edital em dezembro, 03/12)",
-          "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital-em-dezembro"
+          "nome": "Nova Concursos (edital publicado)",
+          "url": "https://www.novaconcursos.com.br/portal/noticias/edital-receita-federal-publicado-146-vagas/"
         },
         {
-          "nome": "Diário do Pará (22/10)",
-          "url": "https://diariodopara.com.br/noticias/concurso-receita-federal-banca-pode-ser-anunciada-a-qualquer-momento-veja-o-que-ja-se-sabe/"
-        },
-        {
-          "nome": "Nova Concursos (14/10)",
-          "url": "https://www.novaconcursos.com.br/portal/?p=316750"
-        },
-        {
-          "nome": "Diário do Pará (29/09)",
-          "url": "https://diariodopara.com.br/concursos-e-empregos/concurso-receita-federal-prazo-para-escolha-da-banca-e-prorrogado-e-documento-traz-novidade-veja/"
+          "nome": "Direção Concursos (edital publicado)",
+          "url": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-receita-federal-publicado"
         }
       ],
-      "conferidoEm": "2026-12-17"
+      "conferidoEm": "2026-12-19"
     },
     {
       "id": "banco-do-brasil",

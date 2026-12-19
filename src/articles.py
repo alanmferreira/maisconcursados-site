@@ -474,4 +474,38 @@ ARTICLES = [
 </ul>
 """
 },
+
+{
+ "slug": "concurso-receita-federal-2026-edital-publicado",
+ "cat": "Concursos fiscais",
+ "title": "Concurso Receita Federal: edital publicado com 146 vagas e inscrições a partir de 21/12",
+ "desc": "A Receita Federal publicou o edital com 146 vagas para Auditor-Fiscal e Analista-Tributário, banca FGV e prova em 21 de março de 2027. Veja prazos, salários e taxas.",
+ "excerpt": "146 vagas, nível superior, banca FGV. Inscrições de 21/12/2026 a 04/02/2027 e prova em 21/03/2027.",
+ "min": 3,
+ "date": "2026-12-19",
+ "body": """
+<p>Saiu o edital da Receita Federal, publicado no Diário Oficial da União de 18/12/2026. São 146 vagas para cargos de nível superior, com prova organizada pela FGV. As inscrições ainda não abriram: começam na segunda-feira, 21 de dezembro.</p>
+
+<h2>Resumo do edital</h2>
+<ul>
+<li><strong>Vagas:</strong> 30 para Auditor-Fiscal e 116 para Analista-Tributário, além de cadastro de reserva.</li>
+<li><strong>Salário inicial:</strong> R$ 22.921,71 (Auditor-Fiscal) e R$ 12.735,99 (Analista-Tributário).</li>
+<li><strong>Inscrições:</strong> das 16h de 21/12/2026 às 16h de 04/02/2027, somente pela internet, no site da FGV. Taxa de R$ 230 (Auditor-Fiscal) e R$ 130 (Analista-Tributário), paga até 05/02/2027.</li>
+<li><strong>Isenção da taxa:</strong> pedidos de 21/12/2026 a 05/01/2027, para quem tem inscrição no CadÚnico ou é doador de medula óssea.</li>
+<li><strong>Prova:</strong> objetiva e discursiva em 21/03/2027, nas capitais e no Distrito Federal.</li>
+<li><strong>Requisito:</strong> graduação em qualquer área, reconhecida pelo MEC.</li>
+</ul>
+
+<h2>Como começar</h2>
+<p>Com a prova em março, você tem pouco mais de três meses. Monte um plano com <a href="como-montar-um-cronograma-que-te-motive.html">um cronograma que te motive</a> e, se precisar da isenção, leia <a href="isencao-taxa-de-inscricao-concurso-como-pedir.html">como pedir a isenção da taxa</a>. Acompanhe os demais prazos na <a href="../editais.html">página de editais</a>.</p>
+<p>Confirme sempre os dados no edital oficial, no site da FGV, antes de se inscrever.</p>
+
+<h2>Fontes</h2>
+<ul>
+<li><a href="https://www.acheconcursos.com.br/concursos-brasil/concurso-receita-federal-2026-2027-edital-inscricao-95459" target="_blank" rel="noopener">Ache Concursos: edital Receita Federal</a></li>
+<li><a href="https://www.novaconcursos.com.br/portal/noticias/edital-receita-federal-publicado-146-vagas/" target="_blank" rel="noopener">Nova Concursos: edital Receita Federal publicado</a></li>
+<li><a href="https://www.direcaoconcursos.com.br/noticias/edital-concurso-receita-federal-publicado" target="_blank" rel="noopener">Direção Concursos: edital Receita Federal publicado</a></li>
+</ul>
+"""
+},
 ]

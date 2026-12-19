@@ -1,10 +1,30 @@
 {
-  "data": "17/12",
+  "data": "19/12",
   "titulo": "Giro dos Concursos",
   "itens": [
-    {"tag": "ENCERROU", "tom": "info", "titulo": "PC-PE: inscrições fechadas", "detalhe": "Cebraspe. 1.315 vagas. Prazo final foi 16/12, 23h59."},
-    {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. 150 vagas. Edital ainda não publicado."},
-    {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Receita Federal: até 03/01", "detalhe": "Banca FGV. 146 vagas. Edital ainda não saiu."},
-    {"tag": "DICA", "tom": "good", "titulo": "Revise seus erros hoje", "detalhe": "Refaça as 10 questões que mais errou esta semana."}
+    {
+      "tag": "NOVO",
+      "tom": "good",
+      "titulo": "Receita: edital saiu!",
+      "detalhe": "FGV. 146 vagas. Inscrições de 21/12 a 04/02."
+    },
+    {
+      "tag": "ATENÇÃO",
+      "tom": "warn",
+      "titulo": "Isenção: 21/12 a 05/01",
+      "detalhe": "Receita Federal. Prova em 21/03/2027."
+    },
+    {
+      "tag": "EM ACOMPANHAMENTO",
+      "tom": "info",
+      "titulo": "Bacen: edital até 30/12",
+      "detalhe": "Banca FGV. 150 vagas. Edital ainda não saiu."
+    },
+    {
+      "tag": "DICA",
+      "tom": "good",
+      "titulo": "Leia o edital hoje",
+      "detalhe": "Marque as matérias e o peso de cada uma na prova."
+    }
   ]
 }
