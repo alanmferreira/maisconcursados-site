@@ -508,4 +508,38 @@ ARTICLES = [
 </ul>
 """
 },
+
+{
+ "slug": "concurso-trt-mt-2026-edital-publicado",
+ "cat": "Concursos de tribunais",
+ "title": "Concurso TRT-MT: edital publicado, banca FCC e salários de até R$ 16 mil",
+ "desc": "O TRT da 23ª Região (Mato Grosso) publicou edital para Técnico e Analista Judiciário, com banca FCC, cadastro de reserva e prova em 16 de maio de 2027.",
+ "excerpt": "Cadastro de reserva, banca FCC. Inscrições de 11/01 a 12/02/2027 e prova em 16/05/2027.",
+ "min": 2,
+ "date": "2026-12-21",
+ "body": """
+<p>O TRT da 23ª Região (Mato Grosso) publicou, em 16/12/2026, o edital do concurso para servidores. A organização é da FCC e a seleção é para cadastro de reserva.</p>
+
+<h2>Resumo do edital</h2>
+<ul>
+<li><strong>Cargos:</strong> Técnico e Analista Judiciário, em diferentes áreas.</li>
+<li><strong>Salário inicial:</strong> R$ 9.776,71 (Técnico) e R$ 16.040,88 (Analista), mais auxílio-alimentação.</li>
+<li><strong>Inscrições:</strong> de 11/01/2027 (10h) a 12/02/2027 (23h59), pelo site da FCC. Pagamento até 15/02/2027.</li>
+<li><strong>Taxa:</strong> R$ 100 (Técnico) e R$ 120 (Analista).</li>
+<li><strong>Isenção:</strong> de 11 a 13/01/2027, para inscritos no CadÚnico ou doadores de medula óssea.</li>
+<li><strong>Prova:</strong> 16/05/2027, em Cuiabá.</li>
+</ul>
+
+<h2>Como começar</h2>
+<p>A prova é só em maio, então há tempo para construir base. Veja <a href="como-montar-um-cronograma-que-te-motive.html">como montar um cronograma que te motive</a> e acompanhe os prazos na <a href="../editais.html">página de editais</a>.</p>
+<p>Confirme sempre os dados no edital oficial, no site da FCC, antes de se inscrever.</p>
+
+<h2>Fontes</h2>
+<ul>
+<li><a href="https://folha.qconcursos.com/n/concurso-trt-mt-2026-edital" target="_blank" rel="noopener">Folha Qconcursos: edital TRT-MT</a></li>
+<li><a href="https://diariodonordeste.verdesmares.com.br/papo-carreira/trt-mt-divulga-edital-de-concurso-para-cadastro-de-reserva-com-salarios-de-ate-r-16-mil-1.3812271" target="_blank" rel="noopener">Diário do Nordeste: TRT-MT divulga edital</a></li>
+<li><a href="https://magistrarcursos.com.br/blog/concurso-trt-23-mt-edital-publicado-para-servidores-iniciais-de-ate-r-16-mil/" target="_blank" rel="noopener">Magistrar: cronograma e isenção</a></li>
+</ul>
+"""
+},
 ]

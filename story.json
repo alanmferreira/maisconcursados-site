@@ -1,30 +1,30 @@
 {
-  "data": "19/12",
+  "data": "21/12",
   "titulo": "Giro dos Concursos",
   "itens": [
     {
-      "tag": "NOVO",
-      "tom": "good",
-      "titulo": "Receita: edital saiu!",
-      "detalhe": "FGV. 146 vagas. Inscrições de 21/12 a 04/02."
+      "tag": "ATENÇÃO",
+      "tom": "warn",
+      "titulo": "Receita: abre hoje, 16h",
+      "detalhe": "Inscrições até 04/02. FGV, 146 vagas. Prova em 21/03/2027."
     },
     {
       "tag": "ATENÇÃO",
       "tom": "warn",
-      "titulo": "Isenção: 21/12 a 05/01",
-      "detalhe": "Receita Federal. Prova em 21/03/2027."
+      "titulo": "Isenção até 05/01",
+      "detalhe": "Receita Federal: CadÚnico ou doador de medula."
+    },
+    {
+      "tag": "NOVO",
+      "tom": "good",
+      "titulo": "TRT-MT: edital saiu",
+      "detalhe": "FCC, até R$ 16 mil. Inscrições de 11/01 a 12/02/2027."
     },
     {
       "tag": "EM ACOMPANHAMENTO",
       "tom": "info",
       "titulo": "Bacen: edital até 30/12",
-      "detalhe": "Banca FGV. 150 vagas. Edital ainda não saiu."
-    },
-    {
-      "tag": "DICA",
-      "tom": "good",
-      "titulo": "Leia o edital hoje",
-      "detalhe": "Marque as matérias e o peso de cada uma na prova."
+      "detalhe": "Banca FGV. Edital ainda não saiu."
     }
   ]
 }

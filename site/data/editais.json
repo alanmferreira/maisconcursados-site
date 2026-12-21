@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19",
+  "atualizadoEm": "2026-12-21",
   "aviso": "Conferido em 13/10/2026 no texto dos editais e em pelo menos duas fontes independentes. Os sites das bancas bloquearam a leitura automática, por isso confirme sempre no edital oficial antes de se inscrever.",
   "editais": [
     {
@@ -254,7 +254,7 @@
           "url": "https://www.novaconcursos.com.br/portal/concursos/concurso-bacen"
         }
       ],
-      "conferidoEm": "2026-12-17"
+      "conferidoEm": "2026-12-21"
     },
     {
       "id": "receita-federal",
@@ -267,7 +267,7 @@
       "vagasTexto": "146 (116 Analista-Tributário, 30 Auditor-Fiscal) + cadastro de reserva",
       "salario": "R$ 22.921,71 (Auditor-Fiscal) · R$ 12.735,99 (Analista-Tributário)",
       "inscricoesAte": "2027-02-04",
-      "obs": "Edital nº 1/2026 publicado no DOU de 18/12/2026. Inscrições de 21/12/2026 (16h) a 04/02/2027 (16h), só pela internet, no site da FGV (conhecimento.fgv.br/concursos/rfb26). Taxa R$ 230 (Auditor-Fiscal) e R$ 130 (Analista-Tributário), paga por DARF ou Pix até 05/02/2027. Isenção: pedidos de 21/12/2026 a 05/01/2027 (CadÚnico ou doação de medula). Prova objetiva e discursiva em 21/03/2027, nas capitais e no DF. Exige graduação em qualquer área. As inscrições ainda não abriram: começam em 21/12.",
+      "obs": "Edital nº 1/2026 publicado no DOU de 18/12/2026. Inscrições de 21/12/2026 (16h) a 04/02/2027 (16h), só pela internet, no site da FGV (conhecimento.fgv.br/concursos/rfb26). Taxa R$ 230 (Auditor-Fiscal) e R$ 130 (Analista-Tributário), paga por DARF ou Pix até 05/02/2027. Isenção: pedidos de 21/12/2026 a 05/01/2027 (CadÚnico ou doação de medula). Prova objetiva e discursiva em 21/03/2027, nas capitais e no DF. Exige graduação em qualquer área. As inscrições abrem em 21/12, às 16h.",
       "destaque": true,
       "validado": true,
       "fontes": [
@@ -284,7 +284,37 @@
           "url": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-receita-federal-publicado"
         }
       ],
-      "conferidoEm": "2026-12-19"
+      "conferidoEm": "2026-12-21"
+    },
+    {
+      "id": "trt-23",
+      "org": "TRT da 23ª Região (TRT-MT)",
+      "cargo": "Analista e Técnico Judiciário",
+      "area": "tribunais",
+      "status": "previsto",
+      "banca": "FCC",
+      "vagas": null,
+      "vagasTexto": "Cadastro de reserva",
+      "salario": "R$ 9.776,71 (Técnico) · R$ 16.040,88 (Analista)",
+      "inscricoesAte": "2027-02-12",
+      "previsao": "Edital publicado em 16/12/2026. Inscrições de 11/01 a 12/02/2027.",
+      "obs": "Edital publicado no DOU de 16/12/2026. Inscrições de 11/01/2027 (10h) a 12/02/2027 (23h59) no site da FCC. Taxa R$ 100 (Técnico) e R$ 120 (Analista), paga até 15/02/2027. Isenção: pedidos de 11 a 13/01/2027 (CadÚnico ou doação de medula). Prova em 16/05/2027, em Cuiabá.",
+      "validado": true,
+      "fontes": [
+        {
+          "nome": "Folha Qconcursos (16/12)",
+          "url": "https://folha.qconcursos.com/n/concurso-trt-mt-2026-edital"
+        },
+        {
+          "nome": "Diário do Nordeste (edital no DOU)",
+          "url": "https://diariodonordeste.verdesmares.com.br/papo-carreira/trt-mt-divulga-edital-de-concurso-para-cadastro-de-reserva-com-salarios-de-ate-r-16-mil-1.3812271"
+        },
+        {
+          "nome": "Magistrar (cronograma e isenção)",
+          "url": "https://magistrarcursos.com.br/blog/concurso-trt-23-mt-edital-publicado-para-servidores-iniciais-de-ate-r-16-mil/"
+        }
+      ],
+      "conferidoEm": "2026-12-21"
     },
     {
       "id": "banco-do-brasil",
@@ -655,7 +685,7 @@
       "salario": "R$ 4.713,02 a R$ 8.006,38",
       "inscricoesAte": "2027-01-04",
       "previsao": "",
-      "obs": "Edital publicado em 31/10/2026. Inscrições de 30/11/2026 a 04/01/2027, só pela internet. Isenção de 30/11 a 04/12/2026. Taxa R$ 100 (médio/técnico) e R$ 125 (superior); pagamento até 05/01/2027. Prova objetiva em 07/03/2027 (60 questões). Níveis médio, técnico e superior. Inscrições abrem hoje, 30/11, às 10h.",
+      "obs": "Edital publicado em 31/10/2026. Inscrições de 30/11/2026 a 04/01/2027, só pela internet. Isenção de 30/11 a 04/12/2026. Taxa R$ 100 (médio/técnico) e R$ 125 (superior); pagamento até 05/01/2027. Prova objetiva em 07/03/2027 (60 questões). Níveis médio, técnico e superior.",
       "validado": true,
       "fontes": [
         {
