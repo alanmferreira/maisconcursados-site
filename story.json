@@ -1,13 +1,7 @@
 {
-  "data": "23/12",
+  "data": "24/12",
   "titulo": "Giro dos Concursos",
   "itens": [
-    {
-      "tag": "ATENÇÃO",
-      "tom": "warn",
-      "titulo": "Isenção até 05/01",
-      "detalhe": "Receita Federal (FGV): CadÚnico ou doador de medula."
-    },
     {
       "tag": "EM ACOMPANHAMENTO",
       "tom": "info",
@@ -15,10 +9,16 @@
       "detalhe": "Banca FGV. O edital ainda não saiu."
     },
     {
+      "tag": "ATENÇÃO",
+      "tom": "warn",
+      "titulo": "Receita: isenção até 05/01",
+      "detalhe": "Pedidos para CadÚnico ou doador de medula."
+    },
+    {
       "tag": "DICA",
       "tom": "good",
-      "titulo": "Constância vence",
-      "detalhe": "30 min por dia de Português e Matemática Financeira."
+      "titulo": "Revise no feriado",
+      "detalhe": "Resolva 20 questões de Matemática Financeira por dia."
     }
   ]
 }
