@@ -1,24 +1,9 @@
 {
-  "data": "24/12",
+  "data": "25/12",
   "titulo": "Giro dos Concursos",
   "itens": [
-    {
-      "tag": "EM ACOMPANHAMENTO",
-      "tom": "info",
-      "titulo": "Bacen: edital até 30/12",
-      "detalhe": "Banca FGV. O edital ainda não saiu."
-    },
-    {
-      "tag": "ATENÇÃO",
-      "tom": "warn",
-      "titulo": "Receita: isenção até 05/01",
-      "detalhe": "Pedidos para CadÚnico ou doador de medula."
-    },
-    {
-      "tag": "DICA",
-      "tom": "good",
-      "titulo": "Revise no feriado",
-      "detalhe": "Resolva 20 questões de Matemática Financeira por dia."
-    }
+    {"tag": "NOVO", "tom": "info", "titulo": "BNB: banca é a FGV", "detalhe": "Projeto prevê 744 vagas. Edital só em 2027."},
+    {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV. O edital ainda não saiu."},
+    {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Receita: isenção até 05/01", "detalhe": "Pedidos para CadÚnico ou doador de medula."}
   ]
 }

@@ -542,4 +542,36 @@ ARTICLES = [
 </ul>
 """
 },
+
+{
+ "slug": "concurso-bnb-2027-banca-fgv-744-vagas",
+ "cat": "Concursos bancários",
+ "title": "Concurso BNB: FGV é a banca e o projeto prevê 744 vagas",
+ "desc": "O presidente do Banco do Nordeste anunciou a FGV como banca do próximo concurso. O projeto prevê 744 vagas, mas o edital só deve sair em 2027.",
+ "excerpt": "Banca FGV anunciada pelo presidente do banco. Projeto prevê 744 vagas, ainda sem edital e sem data.",
+ "min": 2,
+ "date": "2026-12-25",
+ "body": """
+<p>O Banco do Nordeste (BNB) deu um passo importante para o próximo concurso: em vídeo divulgado em 22/12/2026, o presidente do banco, Paulo Câmara, apresentou a FGV como banca organizadora.</p>
+
+<h2>O que já é fato e o que ainda não é</h2>
+<ul>
+<li><strong>Banca:</strong> FGV, anunciada pelo presidente do banco. Até 23/12, porém, não havia extrato de contrato no Diário Oficial nem no PNCP.</li>
+<li><strong>Vagas:</strong> o projeto básico enviado às bancas prevê 744, sendo 186 imediatas e 558 de cadastro de reserva. Esse número ainda depende do edital.</li>
+<li><strong>Cargos:</strong> Analista Bancário (nível médio) e Especialista Técnico (nível superior), segundo a imprensa.</li>
+<li><strong>Edital:</strong> sem data oficial. A expectativa é 2027.</li>
+</ul>
+
+<h2>O que fazer agora</h2>
+<p>Como a FGV costuma cobrar interpretação de texto e questões mais longas, vale treinar leitura com tempo. Veja <a href="como-montar-um-cronograma-que-te-motive.html">como montar um cronograma que te motive</a> e acompanhe a situação na <a href="../editais.html">página de editais</a>. Para a área bancária, o <a href="concurso-bacen-2026-o-que-estudar.html">guia do BACEN</a> também ajuda.</p>
+<p>Confirme sempre os dados no edital oficial antes de se inscrever.</p>
+
+<h2>Fontes</h2>
+<ul>
+<li><a href="https://www.novaconcursos.com.br/portal/noticias/concurso-bnb-anuncio-banca-fgv/" target="_blank" rel="noopener">Nova Concursos: BNB anuncia a FGV como banca</a></li>
+<li><a href="https://folha.qconcursos.com/n/concurso-bnb-2027-banca" target="_blank" rel="noopener">Folha Qconcursos: banca e 744 vagas</a></li>
+<li><a href="https://jcconcursos.com.br/noticia/concursos/concurso-bnb-confirmada-oferta-de-744-vagas-e-cadastros-para-niveis-medio-e-superior-147273" target="_blank" rel="noopener">JC Concursos: oferta de 744 vagas</a></li>
+</ul>
+"""
+},
 ]
