@@ -1,10 +1,10 @@
 {
-  "data": "27/12",
+  "data": "28/12",
   "titulo": "Giro dos Concursos",
   "itens": [
     {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV, 150 vagas. Edital ainda não saiu."},
     {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Receita: isenção até 05/01", "detalhe": "Pedidos para CadÚnico ou doador de medula."},
     {"tag": "ATENÇÃO", "tom": "warn", "titulo": "DPE-AM: inscrição até 04/01", "detalhe": "Níveis médio, técnico e superior. Prova em 07/03."},
-    {"tag": "DICA", "tom": "good", "titulo": "Revise matemática hoje", "detalhe": "30 minutos de porcentagem e juros simples rendem."}
+    {"tag": "DICA", "tom": "good", "titulo": "Revise português hoje", "detalhe": "30 minutos de crase e concordância já fazem diferença."}
   ]
 }
