@@ -574,4 +574,44 @@ ARTICLES = [
 </ul>
 """
 },
+
+{
+ "slug": "concurso-bacen-2026-edital-publicado",
+ "cat": "Concursos bancários",
+ "title": "Edital do Bacen saiu: 150 vagas, FGV e salário de até R$ 20 mil",
+ "desc": "O Banco Central publicou no DOU de 28/12/2026 os editais para Auditor e Técnico. Inscrições de 04/01 a 04/02/2027 e prova provável em 11/04/2027.",
+ "excerpt": "Editais publicados no DOU de 28/12. Inscrições de 04/01 a 04/02/2027, prova provável em 11/04.",
+ "min": 3,
+ "date": "2026-12-29",
+ "body": """
+<p>O Banco Central (Bacen) publicou no Diário Oficial da União de 28/12/2026 os editais do novo concurso. A banca é a FGV.</p>
+
+<h2>Os números do edital</h2>
+<ul>
+<li><strong>Vagas:</strong> 150 imediatas, sendo 100 para Auditor (edital nº 1/2026) e 50 para Técnico (edital nº 2/2026), mais cadastro de reserva.</li>
+<li><strong>Salários:</strong> R$ 20.000,00 para Auditor e R$ 8.300,00 para Técnico.</li>
+<li><strong>Escolaridade:</strong> Auditor exige nível superior em qualquer área; Técnico exige nível médio.</li>
+<li><strong>Procurador:</strong> as 20 vagas não estão nestes editais e aguardam edital separado.</li>
+</ul>
+
+<h2>Datas para anotar</h2>
+<ul>
+<li><strong>Inscrições:</strong> de 04/01/2027 (16h) a 04/02/2027 (18h), só pela internet.</li>
+<li><strong>Taxa:</strong> R$ 100 (Auditor) e R$ 70 (Técnico), paga por GRU até 05/02/2027.</li>
+<li><strong>Isenção:</strong> pedidos de 04/01 (16h) a 06/01/2027 (18h), para quem está no CadÚnico (renda per capita de até meio salário mínimo) e doadores de medula.</li>
+<li><strong>Prova:</strong> objetiva e discursiva, com data provável em 11/04/2027, em todas as capitais.</li>
+</ul>
+
+<h2>O que fazer agora</h2>
+<p>Se você pretende pedir isenção, separe a documentação já, porque o prazo é de apenas três dias. Comece a treinar com questões da FGV e use o <a href="concurso-bacen-2026-o-que-estudar.html">guia do que estudar para o Bacen</a>. Para organizar as semanas até abril, veja <a href="como-montar-um-cronograma-que-te-motive.html">como montar um cronograma que te motive</a> e acompanhe tudo na <a href="../editais.html">página de editais</a>.</p>
+<p>Confirme sempre os dados no edital oficial antes de se inscrever.</p>
+
+<h2>Fontes</h2>
+<ul>
+<li><a href="https://www.novaconcursos.com.br/portal/noticias/edital-concurso-bacen-publicado-auditor-tecnico/" target="_blank" rel="noopener">Nova Concursos: edital do Bacen publicado</a></li>
+<li><a href="https://concursos.estrategia.com/portal/concurso-bacen-2027-edital-publicado/" target="_blank" rel="noopener">Estratégia Concursos: edital publicado</a></li>
+<li><a href="https://www.acheconcursos.com.br/concursos-brasil/concurso-banco-central-bacen-2027-sai-edital-com-150-vagas-de-tecnico-e-auditor-95634" target="_blank" rel="noopener">Ache Concursos: 150 vagas</a></li>
+</ul>
+"""
+},
 ]

@@ -1,10 +1,10 @@
 {
-  "data": "28/12",
+  "data": "29/12",
   "titulo": "Giro dos Concursos",
   "itens": [
-    {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "Bacen: edital até 30/12", "detalhe": "Banca FGV, 150 vagas. Edital ainda não saiu."},
+    {"tag": "NOVO", "tom": "good", "titulo": "Bacen: edital publicado", "detalhe": "150 vagas, FGV. Salário até R$ 20 mil. Prova em 11/04."},
+    {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Bacen: inscrição 04/01 a 04/02", "detalhe": "Isenção só de 04/01 a 06/01. Taxa de R$ 70 ou R$ 100."},
     {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Receita: isenção até 05/01", "detalhe": "Pedidos para CadÚnico ou doador de medula."},
-    {"tag": "ATENÇÃO", "tom": "warn", "titulo": "DPE-AM: inscrição até 04/01", "detalhe": "Níveis médio, técnico e superior. Prova em 07/03."},
-    {"tag": "DICA", "tom": "good", "titulo": "Revise português hoje", "detalhe": "30 minutos de crase e concordância já fazem diferença."}
+    {"tag": "ATENÇÃO", "tom": "warn", "titulo": "DPE-AM: inscrição até 04/01", "detalhe": "Níveis médio, técnico e superior. Prova em 07/03."}
   ]
 }
