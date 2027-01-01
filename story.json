@@ -1,10 +1,10 @@
 {
-  "data": "30/12",
+  "data": "01/01",
   "titulo": "Giro dos Concursos",
   "itens": [
-    {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Bacen: isenção 04 a 06/01", "detalhe": "Inscrição de 04/01 a 04/02, na FGV. Prova em 11/04."},
-    {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Receita: inscrição até 04/02", "detalhe": "146 vagas, FGV. Isenção até 05/01."},
-    {"tag": "ENCERRA EM 5 DIAS", "tom": "warn", "titulo": "DPE-AM: até 04/01", "detalhe": "Médio, técnico e superior. Banca FCC, prova em 07/03."},
+    {"tag": "ABRE EM 3 DIAS", "tom": "warn", "titulo": "Bacen: inscrição dia 04/01", "detalhe": "Até 04/02, na FGV. Isenção de 04 a 06/01. Prova em 11/04."},
+    {"tag": "ATENÇÃO", "tom": "warn", "titulo": "Receita: isenção até 05/01", "detalhe": "Inscrição até 04/02, na FGV. Prova em 21/03."},
+    {"tag": "ENCERRA EM 3 DIAS", "tom": "warn", "titulo": "DPE-AM: até 04/01", "detalhe": "Médio, técnico e superior. Banca FCC, prova em 07/03."},
     {"tag": "EM ACOMPANHAMENTO", "tom": "info", "titulo": "BNB: FGV na banca", "detalhe": "Edital previsto para 2027, ainda sem data."}
   ]
 }
